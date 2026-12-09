@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Análisis de Datos (10000040CF) — Resumen de Unidades | UTP</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge">UTP</span>
+        <span class="brand-title">Análisis de Datos (10000040CF) — Contabilidad</span>
+      </div>
+      <div class="controls">
+        <span id="slideCounter" class="counter">1 / 8</span>
+        <button id="prevBtn" class="nav-btn" title="Anterior (Flecha Izquierda)" aria-label="Diapositiva anterior">&#8592;</button>
+        <button id="nextBtn" class="nav-btn" title="Siguiente (Flecha Derecha)" aria-label="Siguiente diapositiva">&#8594;</button>
+        <button id="fsBtn" class="nav-btn fs-btn" title="Pantalla completa (F)">&#x26F6;</button>
+      </div>
+    </header>
+
+    <!-- Progress Bar -->
+    <div class="progress-track">
+      <div id="progressBar" class="progress-fill"></div>
+    </div>
+
+    <!-- Slides Viewport -->
+    <main id="deck" class="deck">
+
+      <!-- SLIDE 1: PORTADA -->
+      <section class="slide active cover-slide" data-title="Portada">
+        <div class="geo-circle geo-1"></div>
+        <div class="geo-circle geo-2"></div>
+        <div class="cover-content">
+          <div class="pill-tag">UNIVERSIDAD TECNOLÓGICA DEL PERÚ &bull; FACULTAD DE NEGOCIOS</div>
+          <h1>Análisis de Datos<br><span class="accent-text">Resumen Ejecutivo del Curso</span></h1>
+          <p class="subtitle">
+            De los fundamentos de programación en Python y la depuración tabular con Pandas hasta la visualización estadística y tableros interactivos en Google Looker Studio.
+          </p>
+          <div class="meta-grid">
+            <div class="meta-card">
+              <span class="meta-label">Carrera</span>
+              <span class="meta-val">Contabilidad</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Código y Ciclo</span>
+              <span class="meta-val">10000040CF &bull; 2026 - Ciclo 2</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Estudiante</span>
+              <span class="meta-val">José Armando Arellano Arnao</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Modalidad</span>
+              <span class="meta-val">Presencial (18 Semanas)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: PANORAMA DEL CURSO -->
+      <section class="slide" data-title="Estructura del Curso">
+        <div class="slide-header">
+          <span class="unit-pill">PANORAMA GENERAL</span>
+          <h2>Ruta de Aprendizaje y Estructura de Evaluación</h2>
+        </div>
+        <p class="lead-desc">
+          El curso desarrolla competencias prácticas para transformar datos empresariales en información estratégica mediante programación en Python y herramientas analíticas de Google.
+        </p>
+        <div class="roadmap-grid">
+          <div class="road-card">
+            <div class="road-num">01</div>
+            <span class="road-weeks">Semanas 1 – 4</span>
+            <h3>Fundamentos de Python</h3>
+            <p>Lógica computacional, variables, condicionales, bucles y funciones en Google Colab.</p>
+          </div>
+          <div class="road-card">
+            <div class="road-num">02</div>
+            <span class="road-weeks">Semanas 5 – 8</span>
+            <h3>Manipulación de Datos</h3>
+            <p>Arreglos con NumPy, DataFrames en Pandas, carga CSV/Excel, limpieza y transformación.</p>
+          </div>
+          <div class="road-card">
+            <div class="road-num">03</div>
+            <span class="road-weeks">Semanas 9 – 12</span>
+            <h3>Visualización Estadística</h3>
+            <p>Gráficos de barras, líneas, dispersión y personalización visual con Matplotlib y Seaborn.</p>
+          </div>
+          <div class="road-card">
+            <div class="road-num">04</div>
+            <span class="road-weeks">Semanas 13 – 18</span>
+            <h3>Informes y Dashboards</h3>
+            <p>Paneles gerenciales interactivos, KPIs y filtros dinámicos en Google Looker Studio.</p>
+          </div>
+        </div>
+        <div class="eval-bar">
+          <span class="eval-title">Sistema de Evaluación:</span>
+          <span class="eval-chip">TA1 (15%)</span>
+          <span class="eval-chip">TA2 (15%)</span>
+          <span class="eval-chip">TA3 (15%)</span>
+          <span class="eval-chip">TA4 (15%)</span>
+          <span class="eval-chip highlight">PA (20%)</span>
+          <span class="eval-chip highlight">TI Final (20%)</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: UNIDAD 1 -->
+      <section class="slide" data-title="Unidad 1: Python">
+        <div class="slide-header">
+          <span class="unit-pill">UNIDAD 1 &bull; SEMANAS 1 A 4</span>
+          <h2>Introducción al Lenguaje de Programación Python</h2>
+        </div>
+        <div class="two-col">
+          <div class="col-info">
+            <div class="info-box">
+              <h4>Conceptos Clave</h4>
+              <ul>
+                <li><strong>Entrada y salida:</strong> Captura y despliegue formateado de datos.</li>
+                <li><strong>Variables y operadores:</strong> Tipos numéricos, texto, booleanos y lógica relacional.</li>
+                <li><strong>Condicionales (<code>if</code>, <code>else</code>):</strong> Bifurcación según reglas de negocio.</li>
+                <li><strong>Bucles (<code>for</code>, <code>while</code>):</strong> Automatización de procesos iterativos.</li>
+                <li><strong>Funciones:</strong> Bloques modulares reutilizables y legibles.</li>
+              </ul>
+            </div>
+            <div class="tools-strip">
+              <strong>Herramientas:</strong>
+              <span class="tool-badge">Python 3</span>
+              <span class="tool-badge">Google Colab</span>
+              <span class="tool-badge">JupyterLab</span>
+            </div>
+          </div>
+          <div class="col-code">
+            <div class="code-card">
+              <div class="code-header">Aplicación: Cálculo de IGV (18%) y clasificación</div>
+              <pre><code>def evaluar_comprobantes(montos):
+    for i, base in enumerate(montos, 1):
+        igv = round(base * 0.18, 2)
+        total = round(base + igv, 2)
+        cat = "Alto" if total &gt; 1000 else "Regular"
+        print(f"F{i}: S/ {total:.2f} -&gt; {cat}")
+
+evaluar_comprobantes([450.0, 1200.0, 820.5])</code></pre>
+              <div class="output-header">Salida en Consola</div>
+              <pre class="console-out"><code>F1: S/ 531.00 -&gt; Regular
+F2: S/ 1416.00 -&gt; Alto
+F3: S/ 968.19 -&gt; Regular</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: UNIDAD 2 -->
+      <section class="slide" data-title="Unidad 2: Manipulación">
+        <div class="slide-header">
+          <span class="unit-pill">UNIDAD 2 &bull; SEMANAS 5 A 8</span>
+          <h2>Manipulación de Datos con Python</h2>
+        </div>
+        <div class="two-col">
+          <div class="col-info">
+            <div class="info-box">
+              <h4>Conceptos Clave</h4>
+              <ul>
+                <li><strong>Cálculo vectorizado:</strong> Operaciones matriciales rápidas sin bucles manuales.</li>
+                <li><strong>Estructuras tabulares:</strong> Vectores <code>Series</code> y tablas <code>DataFrame</code>.</li>
+                <li><strong>Carga y exportación:</strong> Lectura y escritura en CSV y Microsoft Excel.</li>
+                <li><strong>Limpieza de datos:</strong> Imputación de nulos, eliminación de duplicados y control de <em>outliers</em>.</li>
+                <li><strong>Transformación:</strong> Filtros, agrupaciones y creación de columnas derivadas.</li>
+              </ul>
+            </div>
+            <div class="tools-strip">
+              <strong>Librerías:</strong>
+              <span class="tool-badge">NumPy</span>
+              <span class="tool-badge">Pandas</span>
+              <span class="tool-badge">CSV / Excel</span>
+            </div>
+          </div>
+          <div class="col-code">
+            <div class="code-card">
+              <div class="code-header">Aplicación: Depuración de ventas y margen bruto</div>
+              <pre><code>import pandas as pd, numpy as np
+
+df = pd.DataFrame({
+    "Doc": ["F01", "F02", "F02", "F03"],
+    "Ing": [2500.0, 1800.0, 1800.0, np.nan],
+    "Costo": [1500.0, 1100.0, 1100.0, 900.0]
+}).drop_duplicates()
+
+df["Ing"] = df["Ing"].fillna(df["Ing"].mean())
+df["Margen"] = df["Ing"] - df["Costo"]
+print(df[df["Margen"] &gt;= 700])</code></pre>
+              <div class="output-header">DataFrame Resultante</div>
+              <pre class="console-out"><code>  Doc     Ing   Costo  Margen
+0 F01  2500.0  1500.0  1000.0
+1 F02  1800.0  1100.0   700.0
+3 F03  2150.0   900.0  1250.0</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: UNIDAD 3 -->
+      <section class="slide" data-title="Unidad 3: Visualización">
+        <div class="slide-header">
+          <span class="unit-pill">UNIDAD 3 &bull; SEMANAS 9 A 12</span>
+          <h2>Visualización de Datos con Python</h2>
+        </div>
+        <div class="two-col">
+          <div class="col-info">
+            <div class="info-box">
+              <h4>Conceptos Clave</h4>
+              <ul>
+                <li><strong>Gráficos fundamentales:</strong> Barras comparativas, líneas temporales, dispersión e histogramas.</li>
+                <li><strong>Visualización estadística:</strong> Gráficos multivariables integrados directamente con <code>DataFrames</code>.</li>
+                <li><strong>Personalización comunicativa:</strong> Paletas institucionales, títulos claros, etiquetas de ejes y leyendas.</li>
+              </ul>
+            </div>
+            <div class="tools-strip">
+              <strong>Librerías:</strong>
+              <span class="tool-badge">Matplotlib</span>
+              <span class="tool-badge">Seaborn</span>
+            </div>
+            <div class="code-card mini-code">
+              <pre><code>sns.barplot(data=resumen, x="Trimestre",
+            y="Ingresos", palette="Blues_d")
+plt.title("Ingresos Trimestrales 2026")</code></pre>
+            </div>
+          </div>
+          <div class="col-code">
+            <div class="chart-card">
+              <div class="chart-title">Resultado Gráfico: Ingresos Trimestrales 2026 (miles de S/)</div>
+              <svg viewBox="0 0 420 235" class="svg-chart" role="img" aria-label="Gráfico de barras de ingresos trimestrales">
+                <line x1="55" y1="25" x2="55" y2="195" stroke="#94A3B8" stroke-width="1.5"/>
+                <line x1="55" y1="195" x2="395" y2="195" stroke="#94A3B8" stroke-width="1.5"/>
+                <line x1="55" y1="152" x2="395" y2="152" stroke="#E2E8F0" stroke-dasharray="4 4"/>
+                <line x1="55" y1="110" x2="395" y2="110" stroke="#E2E8F0" stroke-dasharray="4 4"/>
+                <line x1="55" y1="67" x2="395" y2="67" stroke="#E2E8F0" stroke-dasharray="4 4"/>
+                <line x1="55" y1="25" x2="395" y2="25" stroke="#E2E8F0" stroke-dasharray="4 4"/>
+                <text x="45" y="199" text-anchor="end" font-size="11" fill="#475569">0</text>
+                <text x="45" y="156" text-anchor="end" font-size="11" fill="#475569">50</text>
+                <text x="45" y="114" text-anchor="end" font-size="11" fill="#475569">100</text>
+                <text x="45" y="71" text-anchor="end" font-size="11" fill="#475569">150</text>
+                <text x="45" y="29" text-anchor="end" font-size="11" fill="#475569">200</text>
+
+                <!-- T1: 120 -->
+                <rect x="82" y="93" width="52" height="102" rx="4" fill="#60A5FA"/>
+                <text x="108" y="86" text-anchor="middle" font-size="11" font-weight="bold" fill="#1E3A8A">S/ 120k</text>
+                <text x="108" y="214" text-anchor="middle" font-size="12" font-weight="bold" fill="#1E293B">T1</text>
+
+                <!-- T2: 145 -->
+                <rect x="164" y="72" width="52" height="123" rx="4" fill="#3B82F6"/>
+                <text x="190" y="65" text-anchor="middle" font-size="11" font-weight="bold" fill="#1E3A8A">S/ 145k</text>
+                <text x="190" y="214" text-anchor="middle" font-size="12" font-weight="bold" fill="#1E293B">T2</text>
+
+                <!-- T3: 138 -->
+                <rect x="246" y="78" width="52" height="117" rx="4" fill="#2563EB"/>
+                <text x="272" y="71" text-anchor="middle" font-size="11" font-weight="bold" fill="#1E3A8A">S/ 138k</text>
+                <text x="272" y="214" text-anchor="middle" font-size="12" font-weight="bold" fill="#1E293B">T3</text>
+
+                <!-- T4: 172 -->
+                <rect x="328" y="49" width="52" height="146" rx="4" fill="#1B365D"/>
+                <text x="354" y="42" text-anchor="middle" font-size="11" font-weight="bold" fill="#9E1B32">S/ 172k</text>
+                <text x="354" y="214" text-anchor="middle" font-size="12" font-weight="bold" fill="#1E293B">T4</text>
+              </svg>
+              <p class="chart-caption">Crecimiento acumulado de +43.3% entre el primer y cuarto trimestre.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: UNIDAD 4 -->
+      <section class="slide" data-title="Unidad 4: Looker Studio">
+        <div class="slide-header">
+          <span class="unit-pill">UNIDAD 4 &bull; SEMANAS 13 A 18</span>
+          <h2>Creación de Informes y Paneles de Datos</h2>
+        </div>
+        <div class="two-col">
+          <div class="col-info">
+            <div class="info-box">
+              <h4>Conceptos Clave</h4>
+              <ul>
+                <li><strong>Interfaz BI:</strong> Gestión de lienzo, menús de propiedades y páginas múltiples.</li>
+                <li><strong>Fuentes de datos:</strong> Conexión con CSV/Google Sheets, dimensiones, métricas y campos calculados.</li>
+                <li><strong>Dashboards básicos:</strong> Diseño equilibrado de tarjetas KPI, series temporales y comparativos.</li>
+                <li><strong>Controles interactivos:</strong> Filtros desplegables y selectores de rango de fechas en tiempo real.</li>
+              </ul>
+            </div>
+            <div class="tools-strip">
+              <strong>Plataforma:</strong>
+              <span class="tool-badge">Google Looker Studio</span>
+              <span class="tool-badge">Google Sheets</span>
+            </div>
+          </div>
+          <div class="col-code">
+            <div class="dashboard-mockup">
+              <div class="dash-top">
+                <span>Panel Gerencial — Rentabilidad por Centro de Costos</span>
+                <span class="dash-filter">Filtro: Todo 2026 &#9662;</span>
+              </div>
+              <div class="kpi-row">
+                <div class="kpi-box">
+                  <span class="kpi-lbl">Ingresos Totales</span>
+                  <span class="kpi-num">S/ 575,000</span>
+                </div>
+                <div class="kpi-box">
+                  <span class="kpi-lbl">Gastos Totales</span>
+                  <span class="kpi-num">S/ 362,500</span>
+                </div>
+                <div class="kpi-box kpi-accent">
+                  <span class="kpi-lbl">Utilidad Neta</span>
+                  <span class="kpi-num">S/ 212,500</span>
+                </div>
+              </div>
+              <div class="dash-notes">
+                <p><strong>Campo Calculado:</strong> <code>Utilidad = Ingresos - Gastos</code></p>
+                <p><strong>Interactividad:</strong> Al filtrar por sucursal o trimestre, las tarjetas KPI, la curva mensual y la distribución por área se recalculan automáticamente sin alterar la base original.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: FLUJO INTEGRAL -->
+      <section class="slide" data-title="Flujo Analítico">
+        <div class="slide-header">
+          <span class="unit-pill">SÍNTESIS APLICADA</span>
+          <h2>Flujo Integral de Analítica Contable y Financiera</h2>
+        </div>
+        <div class="pipeline-row">
+          <div class="pipe-step">
+            <div class="pipe-badge">Paso 1</div>
+            <h4>Ingesta</h4>
+            <p>Exportación de registros contables desde ERP o Excel hacia CSV.</p>
+          </div>
+          <div class="pipe-arrow">&#10132;</div>
+          <div class="pipe-step">
+            <div class="pipe-badge">Paso 2</div>
+            <h4>Depuración</h4>
+            <p>Limpieza de duplicados, nulos y cálculo de márgenes con <strong>Pandas</strong>.</p>
+          </div>
+          <div class="pipe-arrow">&#10132;</div>
+          <div class="pipe-step">
+            <div class="pipe-badge">Paso 3</div>
+            <h4>Exploración</h4>
+            <p>Detección de tendencias y anomalías con <strong>Matplotlib / Seaborn</strong>.</p>
+          </div>
+          <div class="pipe-arrow">&#10132;</div>
+          <div class="pipe-step">
+            <div class="pipe-badge">Paso 4</div>
+            <h4>Decisión</h4>
+            <p>Publicación de indicadores ejecutivos en <strong>Looker Studio</strong>.</p>
+          </div>
+        </div>
+        <div class="impact-banner">
+          <strong>Valor en la gestión contable:</strong> Automatizar la preparación de datos elimina tareas manuales repetitivas, minimiza errores de consolidación y libera tiempo para el análisis financiero estratégico.
+        </div>
+      </section>
+
+      <!-- SLIDE 8: CONCLUSIÓN Y FUENTES -->
+      <section class="slide" data-title="Conclusión y Fuentes">
+        <div class="slide-header">
+          <span class="unit-pill">CIERRE Y REFERENCIAS</span>
+          <h2>Conclusión Personal y Fuentes Consultadas</h2>
+        </div>
+        <div class="conclusion-card">
+          <h3>Conclusión Personal</h3>
+          <p>
+            Lo que más me sirvió del curso fue comprender cómo conectar el flujo completo de trabajo con datos, desde la depuración automatizada de registros en Python mediante Pandas hasta su presentación ejecutiva en tableros interactivos con Google Looker Studio. En el ámbito de la contabilidad, donde gran parte del tiempo operativo suele invertirse en revisar manualmente hojas de cálculo extensas, aprender a limpiar valores inconsistentes, detectar duplicados y generar indicadores visuales reproducibles reduce significativamente los errores operativos y permite enfocar el esfuerzo en interpretar los resultados financieros para respaldar decisiones estratégicas dentro de una empresa.
+          </p>
+        </div>
+        <div class="refs-box">
+          <h4>Fuentes Consultadas</h4>
+          <ul>
+            <li>Hinojosa Gutiérrez, Á. <em>Python paso a paso</em>. RA-MA Editorial.</li>
+            <li>Ortega Candel, J. M. (2024). <em>Ingeniería de datos: diseño, implementación y optimización de flujos de datos en Python</em>. RA-MA Editorial.</li>
+            <li>Universidad Tecnológica del Perú (UTP). (2026). <em>Sílabo del curso Análisis de Datos (10000040CF) — Carrera de Contabilidad</em>.</li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Slide Dots Navigation -->
+    <footer class="bottom-dots" id="dotsContainer"></footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
